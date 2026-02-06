@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+@keyframes scaleIn {
+  from { transform: scale(0.9); opacity: 0 }
+  to { transform: scale(1); opacity: 1 }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+.animate-scaleIn {
+  animation: scaleIn 0.25s ease-out;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+.input:focus {
+  border-color: #2563eb;
+}
+
+/* Buttons */
+.btn-primary {
+  flex: 1;
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.2s;
+}
+.btn-primary:hover {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  flex: 1;
+  background: #e5e7eb;
+  padding: 10px;
+  border-radius: 10px;
+}
+.card {
+  border-left: 5px solid;
+  padding: 20px;
+  border-radius: 14px;
+  background: white;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
+.card h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+.icon {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+
